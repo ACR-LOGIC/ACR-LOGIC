@@ -1,4 +1,4 @@
-# ACR LOGIC — Runtime Data & AI Governance
+# ACR LOGIC — Runtime Data Governance
 
 > **"Don't let AI sneak up on you."**
 
