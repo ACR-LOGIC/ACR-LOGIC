@@ -56,7 +56,7 @@ Because I'm building this at the early stage, **community support and honest fee
 Founder, ACR LOGIC  
 * Former Eligibility Services & Data Entry Supervisor (6 years leading 20–70+ associate teams in regulated Texas HHSC healthcare operations)
 * Background in Workforce Management, Quality Assurance Leadership & Lean Operational Process Improvement
-* [LinkedIn](https://www.linkedin.com/in/andres-chavez-operations) | [acrlogic.com](https://acrlogic.com)
+* [LinkedIn](https://www.linkedin.com/in/andres-chavez-ramirez) | [acrlogic.com](https://acrlogic.com)
 
 ---
 
