@@ -9,6 +9,7 @@ ACR LOGIC builds deterministic, local-first runtime governance infrastructure en
 ## 🌐 Ecosystem & Live Links
 
 * **ACR LOGIC (Corporate & Architecture Hub):** [acrlogic.com](https://acrlogic.com)
+* **andreschavezramirez.pro:** [andreschavezramirez.pro](https://andreschavezramirez.pro)
 * **GovernWorld (Data Governance Platform):** [governworld.acrlogic.com](https://governworld.acrlogic.com)
 * **GovernWorld Data Authority (Chrome Web Store):** [Install Browser Extension](https://chromewebstore.google.com/detail/governworld-data-authorit/jecmnmobkklaenljchbepeddmjjnffan)
 * **GovernWorld Extension Repository:** [github.com/ACR-LOGIC/governworld-extension](https://github.com/ACR-LOGIC/governworld-extension)
